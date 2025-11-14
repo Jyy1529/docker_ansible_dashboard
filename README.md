@@ -1,6 +1,6 @@
 # docker_ansible_dashboard
 
-docker部署数据大屏期末作业
+docker部署数据大屏
 
 # About 本项目
 
